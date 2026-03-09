@@ -1,0 +1,8 @@
+{
+    "files.exclude":{
+       "docker-compose.yml": true
+       "Dockerfile": true
+       "xdebug.ini": true
+       ".gitignore": true
+    }
+}
